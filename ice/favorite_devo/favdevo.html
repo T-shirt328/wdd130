@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Favorite Devotionals</title>
+  <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header-image">
+        <h1>My Favorite<br>Devotionals</h1>
+      </div>
+    </header>
+    <main>
+      <div class="content-box">
+        <table>
+          <tr>
+            <th>Speaker</th>
+            <th>Title</th>
+            <th>Location</th>
+            <th>Year</th>
+          </tr>
+          <tr>
+            <td>Sam Eidam</td>
+            <td>Divine Intelligence Guiding Our Use of Artificial Intelligence</td>
+            <td>BYU-I I-Center</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Justin Collings</td>
+            <td>A Prophet's Vision for Your Education</td>
+            <td>BYU-I I-Center</td>
+            <td>2026</td>
+          </tr>
+          <tr>
+            <td>Elder Mark A. Bragg</td>
+            <td>Christlike Resiliency</td>
+            <td>BYU-I I-Center</td>
+            <td>2026</td>
+          </tr>
+        </table>
+        <h2>Add a Favorite Devotional</h2>
+        <form>
+          <label for="speaker">Speaker</label>
+          <input type="text" id="speaker" name="speaker">
+          <label for="title">Title</label>
+          <input type="text" id="title" name="title">
+          <label for="location">Location</label>
+          <input type="text" id="location" name="location">
+          <label for="year">Year</label>
+          <input type="number" id="year" name="year">
+          <button type="submit">Add Devotional</button>
+        </form>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
