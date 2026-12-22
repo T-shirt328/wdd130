@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Developer Portfolio | Home</title>
-    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/style.css">
 </head>
 <body>
     <div id="content">
@@ -93,7 +93,7 @@
                         </tr>
                         <tr>
                             <td>Portal Page</td>
-                            <td>In Progress</td>
+                            <td>Complete</td>
                         </tr>
                     </table>
                 </div>
@@ -101,14 +101,17 @@
             <section class="contact">
                 <h2>Contact Me</h2>
                 <p>Questions, comments, concerns, or compliments? Send me a message.</p>
+                <p class="contact-notice">
+                    This contact form is currently disabled and cannot send messages.
+                </p>
                 <form>
                     <label for="name">Name</label>
-                    <input type="text" id="name" name="name">
+                    <input disabled type="text" id="name" name="name">
                     <label for="email">Email</label>
-                    <input type="email" id="email" name="email">
+                    <input disabled type="email" id="email" name="email">
                     <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5"></textarea>
-                    <button type="submit">Submit</button>
+                    <textarea disabled id="message" name="message" rows="5"></textarea>
+                    <button type="submit" disabled>Submit</button>
                 </form>
             </section>
         </main>
