@@ -28,6 +28,7 @@ img {
     height: auto;
 }
 
+
 /* Header */
 
 header {
@@ -166,6 +167,10 @@ header nav a:hover {
 }
 
 /* Skills and Coursework */
+
+.skills {
+    margin-bottom: 20px;
+}
 
 .skills-coursework {
     display: grid;
